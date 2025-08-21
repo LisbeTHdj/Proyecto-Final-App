@@ -1,0 +1,22 @@
+{
+  "name": "medioambiente_project",
+  "version": "1.0.0",
+  "description": "lib/\r ├── main.dart                 # Punto de entrada de la aplicación\r ├── providers/               # Estado global de la aplicación\r │   ├── auth_provider.dart   # Manejo de autenticación\r │   └── api_provider.dart    # Comunicación con la API\r ├── screens/                 # Pantallas de la aplicación\r │   ├── splash_screen.dart\r │   ├── home_screen.dart\r │   ├── login_screen.dart\r │   ├── about_us_screen.dart\r │   ├── services_screen.dart\r │   ├── news_screen.dart\r │   ├── videos_screen.dart\r │   ├── protected_areas_screen.dart\r │   ├── areas_map_screen.dart\r │   ├── environmental_measures_screen.dart\r │   ├── team_screen.dart\r │   ├── volunteer_screen.dart\r │   ├── about_dev_screen.dart\r │   ├── regulations_screen.dart (protegida)\r │   ├── report_damage_screen.dart (protegida)\r │   ├── my_reports_screen.dart (protegida)\r │   ├── reports_map_screen.dart (protegida)\r │   └── change_password_screen.dart (protegida)\r └── widgets/\r     └── app_drawer.dart      # Menú lateral de navegación",
+  "main": "cors-proxy.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "http-proxy-middleware": "^3.0.5"
+  },
+  "devDependencies": {}
+}
